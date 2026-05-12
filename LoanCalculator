@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TheAppsFactory01</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0f172a;
+    color:white;
+    text-align:center;
+}
+
+.container{
+    padding:60px 20px;
+}
+
+.logo{
+    width:180px;
+    border-radius:30px;
+    box-shadow:0 0 25px rgba(0,0,0,.5);
+}
+
+h1{
+    font-size:48px;
+    margin-top:20px;
+}
+
+p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.7;
+    color:#cbd5e1;
+}
+
+.button{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 30px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:15px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="logo.png" class="logo">
+
+<h1>TheAppsFactory01</h1>
+
+<p>
+Official applications and Android projects by TheAppsFactory01.
+Apps optimized for Android users with fast downloads and clean design.
+</p>
+
+<a class="button" href="#">
+Download App
+</a>
+
+</div>
+
+</body>
+</html>
